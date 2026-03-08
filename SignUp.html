@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Sign Up</title>
+</head>
+<body class="bg-gray-100">
+    <div class="border border-gray-300 grid justify-self-center  rounded-xl mt-14 bg-white ">
+        <div class="grid justify-self-center justify-items-center px-20 py-10">
+            <img src="https://abtalna.net/abtalna_logo.png" class="h-10">
+            <h1 class="font-bold">Sign up</h1>
+            <span class="flex gap-1">
+                <h1 class="text-gray-500">or</h1>
+                <a href="SignIn.html" class="font-semibold text-red-500 cursor-pointer">sign in to your account</a>
+            </span>
+
+        </div>
+
+        <div class="px-10 grid grid-rows-8 gap-5">
+            <div class="">
+                <label class="flex mb-3">Company Name <h1 class="text-red-600">*</h1></label>
+                <input class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors">
+            </div>
+
+            <div class="">
+                <label class="flex mb-3">Your Name<h1 class="text-red-600">*</h1></label>
+                <input class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors">
+            </div>
+
+
+            <div class="">
+                <label class="flex mb-3">Country Code <h1 class="text-red-600">*</h1></label>
+                <!-- <input list="cities" type="text" class="border border-gray-300 rounded w-96 h-9 "> -->
+                <select class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors">
+                    <option value="Egypt">+20 (Egypt)</option>
+                    <option value="Saudi">+966 (Saudi Arabia)</option>
+                    <option value="UAE">+971 (UAE)</option>
+                    <option value="USA">+1 (USA)</option>
+                    <option value="UK">+44 (UK)</option>
+                </select>
+            </div>
+
+
+            <div class="">
+                <label class="flex mb-3">Phone Number <h1 class="text-red-600">*</h1></label>
+                <input type="tel" class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors">
+            </div>
+
+            <div class="">
+                <label class="flex mb-3">Email <h1 class="text-red-600">*</h1></label>
+                <input type="email" class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors ">
+            </div>
+
+            <div class="">
+                <label class="flex mb-3">Password <h1 class="text-red-600">*</h1></label>
+                <input type="password" class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors">
+            </div>
+
+            <div class="">
+                <label class="flex mb-3">Confirm Password<h1 class="text-red-600">*</h1></label>
+                <input type="password" class="border border-gray-300 rounded-lg w-96 h-9 outline-none focus:border-red-600 focus:border-2 transition-colors">
+            </div>
+
+            <button class=" rounded-lg w-96 h-9 text-white bg-red-500 hover:bg-red-600 ">Sign up</button>
+        </div>
+    </div>
+</body>
+</html>
